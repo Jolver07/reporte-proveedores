@@ -4,6 +4,9 @@
   "main": "worker.js",
   "compatibility_date": "2025-07-18",
 
+  // Workspace de Claude (organización Naturisa) al que se cargan las llamadas del agente.
+  "vars": { "ANTHROPIC_WORKSPACE_ID": "wrkspc_015htftjz1vWXb8RFNxhK9P9" },
+
   // Página del reporte (index.html, _headers, robots.txt)
   "assets": {
     "directory": "./reporte-proveedores-worker/public",
